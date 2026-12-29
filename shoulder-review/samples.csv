@@ -1,0 +1,24 @@
+Image ID,Region,Center X,Center Y,Before R,Before G,Before B,After R,After G,After B,Largest channel difference
+mapped,197 inset,387,307,36,71,53,36,71,53,0
+mapped,197 rim,449,332,144,76,35,144,76,35,0
+mapped,197 lower inset,349,400,47,74,46,48,74,46,1
+mapped,Reference chest,635,395,63,35,13,64,35,13,1
+metal,197 shell,417,313,120,68,21,120,69,21,1
+metal,199 shell,813,307,41,27,14,41,27,14,0
+metal,199 inset,762,332,49,32,16,49,32,16,0
+metal,Reference chest,589,378,34,71,138,34,71,138,0
+teethswap,019 undyed spike,312,306,130,120,97,130,120,97,0
+teethswap,019 undyed spike,431,349,120,115,94,120,115,94,0
+teethswap,019 plate,413,289,28,55,43,28,55,43,0
+teethswap,019 base,367,420,16,31,24,16,31,24,0
+teethswap,Reference chest,682,372,81,16,21,81,16,21,0
+composite,219 feather,452,270,48,28,26,48,28,26,0
+composite,219 feather,459,325,49,29,27,49,29,27,0
+composite,006 cap,751,266,106,60,32,106,60,32,0
+composite,006 trim,793,318,16,26,29,15,26,29,1
+composite,Reference chest,602,379,113,65,37,113,65,37,0
+cape,260 yoke,643,140,89,36,14,90,36,14,1
+cape,260 upper cloth,640,282,15,66,77,15,67,78,1
+cape,260 lower cloth,666,541,16,71,81,16,71,81,0
+cape,260 lower fold,607,624,15,66,77,15,66,77,0
+cape,Reference arm,750,325,108,52,18,108,52,18,0
